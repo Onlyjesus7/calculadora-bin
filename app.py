@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request
-from calcuBIN6 import CalculadoraSistemasNumericos, ConversorNumerico
+from calculadora_logica import CalculadoraSistemasNumericos, ConversorNumerico
 
 app = Flask(__name__)
 calc = CalculadoraSistemasNumericos()
